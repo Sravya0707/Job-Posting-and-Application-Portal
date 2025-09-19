@@ -1,0 +1,7 @@
+package com.example.project2.repo;
+
+import com.example.project2.entity.Jobs;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface JobRepo extends JpaRepository<Jobs, Long> {
+}
